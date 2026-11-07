@@ -25,7 +25,7 @@ function Get-doclibs {
 }
 
 function excon {
-     Connect-ExchangeOnline -UserPrincipalName thilbert@clinical.law.berkeley.edu -LoadCmdletHelp
+     Connect-ExchangeOnline -UserPrincipalName tomh@clinical.law.berkeley.edu -LoadCmdletHelp
 }
 
 function getpro { 

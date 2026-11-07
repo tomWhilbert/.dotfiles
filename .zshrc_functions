@@ -129,7 +129,7 @@ scrub () {
 
 #*** Updated to use AWS variables - see bitwarden entry ***
 # setb2() {        
-#     export b2_repo="b2:mbp14-home-restic:"
+#     export b2_repo="s3:s3.us-west-002.backblazeb2.com/backrest-twh"
 #     export RESTIC_PASSWORD="security find-generic-password -a $USER -s restic -w"
 #     export B2_ACCOUNT_ID="$(security find-generic-password -a $USER -s b2_id -w)"
 #     export B2_ACCOUNT_KEY="$(security find-generic-password -a $USER -s b2_key -w)"
