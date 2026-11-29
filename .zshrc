@@ -35,6 +35,9 @@ export PATH=$GOPATH/bin:$GOROOT/bin:$HOME/.local/bin:$PATH:
    compinit
  fi
 
+# Enable zmv batch renaming
+autoload -Uz zmv
+
 # Lines configured by zsh-newuser-install
 HISTFILE=~/.histfile    
 HISTSIZE=50000
