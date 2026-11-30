@@ -74,8 +74,6 @@ source $PLUGINS/zsh-history-substring-search/zsh-history-substring-search.zsh
 source $DOTS/.zshrc_aliases
 source $DOTS/.zshrc_functions
 
-# export STARSHIP_CONFIG=/Users/tom/.config/starship/starship.toml
-# eval "$(starship init zsh)"
 
 eval "$(oh-my-posh init zsh --config $(brew --prefix oh-my-posh)/themes/multiverse-neon.omp.json)"
 
