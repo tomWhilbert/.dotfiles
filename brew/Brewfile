@@ -1,0 +1,123 @@
+tap "garethgeorge/backrest-tap", trusted: true
+tap "jandedobbeleer/oh-my-posh", trusted: true
+tap "powershell/tap", trusted: true
+tap "teamookla/speedtest", trusted: true
+
+# Microsoft Azure CLI 2.0
+brew "azure-cli"
+# Clone of cat(1) with syntax highlighting and Git integration
+brew "bat"
+# GNU File, Shell, and Text utilities
+brew "coreutils"
+# Play, record, convert, and stream select audio and video codecs
+brew "ffmpeg"
+
+# GNU awk utility
+brew "gawk"
+
+
+# Distributed revision control system
+brew "git"
+
+# GNU implementation of the famous stream editor
+brew "gnu-sed"
+# GNU Privacy Guard (OpenPGP)
+brew "gnupg"
+# Open source programming language to build simple/reliable/efficient software
+brew "go"
+# GNU grep, egrep and fgrep
+brew "grep"
+
+# Improved top (interactive process viewer)
+brew "htop"
+
+# Calculate various network masks, etc. from a given IP address
+brew "ipcalc"
+# Update of iperf: measures TCP, UDP, and SCTP bandwidth
+brew "iperf3"
+# Lightweight and flexible command-line JSON processor
+brew "jq"
+
+# Clone of ls with colorful output, file type icons, and more
+brew "lsd"
+# Utility to list open files
+brew "lsof"
+
+# Mac command-line tool that automatically downloads macOS Firmwares / Installers
+brew "mist-cli"
+# 'traceroute' and 'ping' in a single tool
+brew "mtr"
+# NCurses Disk Usage
+brew "ncdu"
+# Ambitious Vim-fork focused on extensibility and agility
+brew "neovim"
+# Port scanning utility for large networks
+brew "nmap"
+
+
+# OpenBSD freely-licensed SSH connectivity tools
+brew "openssh"
+# Swiss-army knife of markup format conversion
+brew "pandoc"
+
+# Rsync for cloud storage
+brew "rclone"
+# Perl-powered file rename script with many helpful built-ins
+brew "rename"
+=
+# Utility that provides fast incremental file transfer
+brew "rsync"
+
+# Very fast implementation of tldr in Rust
+brew "tealdeer"
+
+# Terminal multiplexer
+brew "tmux"
+# Display directories as trees (with optional color/HTML output)
+brew "tree"
+
+
+# UNIX shell (command interpreter)
+brew "zsh"
+# Backrest is a web UI and orchestrator for restic backup.
+brew "garethgeorge/backrest-tap/backrest"
+# Prompt theme engine for any shell
+brew "jandedobbeleer/oh-my-posh/oh-my-posh"
+# Ookla Speedtest
+brew "teamookla/speedtest/speedtest"
+# Password manager that keeps all passwords secure behind one password
+cask "1password"
+# OpenAI's official ChatGPT desktop app
+cask "chatgpt"
+# Web browser
+cask "firefox"
+# Fira Code patched with Nerd Fonts developer icons
+cask "font-fira-code-nerd-font"
+# Fira Mono with Powerline status line symbols
+cask "font-fira-mono-for-powerline"
+# Monospaced typeface for Latin and Cyrillic
+cask "font-ibm-plex-mono"
+# JetBrains Mono patched with Nerd Fonts developer icons
+cask "font-jetbrains-mono-nerd-font"
+# Monospaced Meslo font with icons for the Powerlevel10k shell prompt
+cask "font-meslo-for-powerlevel10k"
+# Space Mono patched with Nerd Fonts developer icons
+cask "font-space-mono-nerd-font"
+# Terminal emulator that uses platform-native UI and GPU acceleration
+cask "ghostty"
+
+
+# Open-source video transcoder
+cask "handbrake-app"
+
+
+
+
+
+
+
+# Multimedia player
+cask "vlc"
+# Network protocol analyzer
+cask "wireshark-app"
+
