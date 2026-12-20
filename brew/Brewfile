@@ -2,23 +2,54 @@ tap "garethgeorge/backrest-tap", trusted: true
 tap "jandedobbeleer/oh-my-posh", trusted: true
 tap "powershell/tap", trusted: true
 tap "teamookla/speedtest", trusted: true
-
+# Record and share terminal sessions
+brew "asciinema"
+# Extendable version manager with support for Ruby, Node.js, Erlang & more
+brew "asdf"
+# Fast, efficient and secure backup program
+brew "restic"
+# High level CLI utility for restic
+brew "autorestic"
 # Microsoft Azure CLI 2.0
 brew "azure-cli"
+# Bourne-Again SHell, a UNIX command interpreter
+brew "bash"
 # Clone of cat(1) with syntax highlighting and Git integration
 brew "bat"
+# Implementation of the DNS protocols
+brew "bind"
+# Linux/OSX/FreeBSD resource monitor
+brew "bpytop"
+# Human-friendly and fast alternative to cut and (sometimes) awk
+brew "choose-rust"
 # GNU File, Shell, and Text utilities
 brew "coreutils"
+# Enhanced version of dd for forensics and security
+brew "dcfldd"
+# Disk Usage/Free Utility - a better 'df' alternative
+brew "duf"
+# More intuitive version of du in rust
+brew "dust"
+# Simple, fast and user-friendly alternative to find
+brew "fd"
 # Play, record, convert, and stream select audio and video codecs
 brew "ffmpeg"
-
+# I/O benchmark and stress test
+brew "fio"
+# Terminal JSON viewer
+brew "fx"
+# Command-line fuzzy finder written in Go
+brew "fzf"
 # GNU awk utility
 brew "gawk"
-
-
+# Disk usage analyzer with console interface written in Go
+brew "gdu"
+# GitHub command-line tool
+brew "gh"
 # Distributed revision control system
 brew "git"
-
+# Audit git repos for secrets
+brew "gitleaks"
 # GNU implementation of the famous stream editor
 brew "gnu-sed"
 # GNU Privacy Guard (OpenPGP)
@@ -27,22 +58,26 @@ brew "gnupg"
 brew "go"
 # GNU grep, egrep and fgrep
 brew "grep"
-
+# Open-source video transcoder available for Linux, Mac, and Windows
+brew "handbrake"
 # Improved top (interactive process viewer)
 brew "htop"
-
+# Display an interface's bandwidth usage
+brew "iftop"
 # Calculate various network masks, etc. from a given IP address
 brew "ipcalc"
 # Update of iperf: measures TCP, UDP, and SCTP bandwidth
 brew "iperf3"
 # Lightweight and flexible command-line JSON processor
 brew "jq"
-
+# C virtualization API
+brew "libvirt"
 # Clone of ls with colorful output, file type icons, and more
 brew "lsd"
 # Utility to list open files
 brew "lsof"
-
+# Bare libuv bindings for lua
+brew "luv"
 # Mac command-line tool that automatically downloads macOS Firmwares / Installers
 brew "mist-cli"
 # 'traceroute' and 'ping' in a single tool
@@ -53,30 +88,46 @@ brew "ncdu"
 brew "neovim"
 # Port scanning utility for large networks
 brew "nmap"
-
-
+# Open-source, cross-platform JavaScript runtime environment
+brew "node"
+# Create, run, and share large language models (LLMs)
+brew "ollama"
 # OpenBSD freely-licensed SSH connectivity tools
 brew "openssh"
 # Swiss-army knife of markup format conversion
 brew "pandoc"
-
+# Python package management tool
+brew "poetry"
+# PDF rendering library (based on the xpdf-3.0 code base)
+brew "poppler"
+# Generic machine emulator and virtualizer
+brew "qemu"
 # Rsync for cloud storage
 brew "rclone"
 # Perl-powered file rename script with many helpful built-ins
 brew "rename"
-=
+# Search tool like grep and The Silver Searcher
+brew "ripgrep"
 # Utility that provides fast incremental file transfer
 brew "rsync"
-
+# Safe, concurrent, practical language
+brew "rust"
 # Very fast implementation of tldr in Rust
 brew "tealdeer"
-
+# OCR (Optical Character Recognition) engine
+brew "tesseract"
 # Terminal multiplexer
 brew "tmux"
 # Display directories as trees (with optional color/HTML output)
 brew "tree"
-
-
+# Extremely fast Python package installer and resolver, written in Rust
+brew "uv"
+# Why is this running?
+brew "witr"
+# Process YAML, JSON, XML, CSV and properties documents from the CLI
+brew "yq"
+# Feature-rich command-line audio/video downloader
+brew "yt-dlp"
 # UNIX shell (command interpreter)
 brew "zsh"
 # Backrest is a web UI and orchestrator for restic backup.
@@ -105,19 +156,53 @@ cask "font-meslo-for-powerlevel10k"
 cask "font-space-mono-nerd-font"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
-
-
+# Web browser
+cask "google-chrome"
+# Client for the Google Drive storage service
+cask "google-drive"
 # Open-source video transcoder
 cask "handbrake-app"
-
-
-
-
-
-
-
+# Jellyfin desktop client
+cask "jellyfin-media-player"
+# Utility that automatically downloads firmwares and installers
+cask "mist"
+# App to write, plan, collaborate, and get organised
+cask "notion"
+# Open-source software for live streaming and screen recording
+cask "obs"
+cask "powershell"
+# Open source virtual/remote desktop application
+cask "rustdesk"
+# Utility to change the default backup interval of Time Machine
+cask "timemachineeditor"
+# Open-source code editor
+cask "visual-studio-code"
 # Multimedia player
 cask "vlc"
 # Network protocol analyzer
 cask "wireshark-app"
-
+# Video communication and virtual meeting platform
+cask "zoom"
+vscode "aaron-bond.better-comments"
+vscode "dbaeumer.vscode-eslint"
+vscode "ecmel.vscode-html-css"
+vscode "google.geminicodeassist"
+vscode "mechatroner.rainbow-csv"
+vscode "ms-azuretools.vscode-bicep"
+vscode "ms-dotnettools.vscode-dotnet-runtime"
+vscode "ms-kusto.kusto-explorer-vscode"
+vscode "ms-python.black-formatter"
+vscode "ms-python.debugpy"
+vscode "ms-python.flake8"
+vscode "ms-python.python"
+vscode "ms-python.vscode-pylance"
+vscode "ms-python.vscode-python-envs"
+vscode "ms-vscode-remote.remote-ssh"
+vscode "ms-vscode-remote.remote-ssh-edit"
+vscode "ms-vscode-remote.vscode-remote-extensionpack"
+vscode "ms-vscode.live-server"
+vscode "ms-vscode.powershell"
+vscode "ms-vscode.remote-explorer"
+vscode "tamasfe.even-better-toml"
+vscode "vscode-icons-team.vscode-icons"
+npm "@google/clasp"
