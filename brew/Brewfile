@@ -134,3 +134,10 @@ cask "vlc"
 # Video communication and virtual meeting platform
 cask "zoom"
 
+#bitwarden
+cask "bitwarden"
+
+
+mas "GarageBand", id: 682658836
+mas "iMovie", id: 408981434
+mas "Magnet", id: 441258766
